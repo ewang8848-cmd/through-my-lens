@@ -28,9 +28,3 @@ Export web copies at approximately 2400 pixels on the long edge, JPEG quality 80
 - Palette: `#d1b1c8`, `#b1b7d1`, `#9b9fb5`, `#8c7284`, `#7a6174`, with dark ink and a light neutral for readability.
 - CSS sizing, lazy loading, graceful missing-photo placeholders and keyboard-operated lightbox.
 - `PROMPT_LOG.md` and `FEATURES.md` record the development process.
-
-## Publishing
-Upload all three HTML pages, `style.css`, `script.js` and the `images` folder to your i6 public web directory using your course's SFTP instructions. Visit the public URL and verify every page and photograph. Submit the URL and a ZIP containing the whole project, including the Markdown files and your photographs. For bonus credit, commit the project to a GitHub repository.
-
-## Status
-The original photographs and portrait have not been provided. They must be added before submission. The website has not been published or committed to GitHub.
