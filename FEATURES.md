@@ -1,0 +1,16 @@
+# Features
+- [x] Three linked HTML pages: Home, Gallery, About
+- [x] Personal introduction as a Chinese NYU Tisch Film & Television student
+- [x] Requested five-color palette and Abril Fatface typography
+- [x] Responsive CSS Grid and Flexbox layouts
+- [x] Homepage with featured image and three destination previews
+- [x] Three country galleries, six photo slots each (18 total)
+- [x] Country anchor navigation and shared page navigation
+- [x] Image display constraints, lazy loading and missing-image placeholders
+- [x] Lightbox with previous/next, keyboard and close controls
+- [x] Reduced-motion support and keyboard focus indicators
+- [x] README and prompt log
+- [ ] Add original photographs, portrait and accurate captions
+- [ ] Browser-test the final photographs on desktop and mobile
+- [ ] Publish to i6
+- [ ] Commit to GitHub (optional bonus)

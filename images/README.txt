@@ -1,0 +1,1 @@
+Add original JPEG photos here: japan-1.jpg to japan-6.jpg, france-1.jpg to france-6.jpg, usa-1.jpg to usa-6.jpg, and optionally portrait.jpg. Compress copies before uploading (about 2400 px long edge, ideally under 1 MB). Keep your originals separately.
